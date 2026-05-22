@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-adasa-orange: #f26522;
+  --color-adasa-bg: #0a0a0a;
+  --color-adasa-surface: #1a1a1a;
+  --color-adasa-muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background-color: var(--color-adasa-bg);
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
