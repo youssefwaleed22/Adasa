@@ -1,6 +1,8 @@
 # Adasa
 
-React + Vite web application.
+React + Vite blog web application.
+
+**Live demo:** https://youssefwaleed22.github.io/Adasa/
 
 ## Setup
 
