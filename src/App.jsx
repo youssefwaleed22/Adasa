@@ -9,8 +9,9 @@ import BlogDetails from "./pages/blogDetails/BlogDetails"
 
 
 function App() {
-  const router = createBrowserRouter([
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, "")
 
+  const router = createBrowserRouter([
     {
       path: "/", element: <Layout />, children: [
         { index: true, element: <Home /> },
@@ -22,10 +23,7 @@ function App() {
         { path: "*", element: <NotFound /> }
       ]
     },
-
-
-
-  ])
+  ], { basename })
 
 
   return (
